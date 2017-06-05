@@ -22,41 +22,41 @@ To convert a registration file which was generated with the Serial Key Generator
 
 5. Take the generated source code and modify the `ValidateSerialKey` method:
 
-> public int ValidateSerialKey(string File, string FileChecksum, string Serial)
-> {
->     // File not exists
->     if (File.Exists(file) != true) return -1;
-> 
->     // File not valif (checksum)
->     if (SHA256File(file) != fileChecksum) return -2;
-> 
->     try
->     {
->         using (var connection = new SqliteConnection($"Data Source={file}"))
->         {
->             connection.Open();
->             var command = new SqliteCommand("SELECT * FROM Hash WHERE SerialHash ='" + SHA512String(serial) + "'", connection);
->             var reader = command.ExecuteReader();
-> 
->             while (reader.Read())
->             {
->                 serialHash = reader.ToString();
->             }
->         }
-> 
->         if (string.IsNullOrEmpty(serialHash))
->         {
->             return -3;
->         }
->         else
->         {
->             return 0;
->         }
->     }
->     catch (Exception ex)
->     {
->         return -4;
->     }
-> }
+>    public int ValidateSerialKey(string File, string FileChecksum, string Serial)
+>    {
+>        // File not exists
+>        if (File.Exists(file) != true) return -1;
+>    
+>        // File not valif (checksum)
+>        if (SHA256File(file) != fileChecksum) return -2;
+>    
+>        try
+>        {
+>            using (var connection = new SqliteConnection($"Data Source={file}"))
+>            {
+>                connection.Open();
+>                var command = new SqliteCommand("SELECT * FROM Hash WHERE SerialHash ='" + SHA512String(serial) + "'", connection);
+>                var reader = command.ExecuteReader();
+>    
+>                while (reader.Read())
+>                {
+>                    serialHash = reader.ToString();
+>                }
+>            }
+>    
+>            if (string.IsNullOrEmpty(serialHash))
+>            {
+>                return -3;
+>            }
+>            else
+>            {
+>                return 0;
+>            }
+>        }
+>        catch (Exception ex)
+>        {
+>            return -4;
+>        }
+>    }
 
 ## Convertion (Serial Key Generator Converter)
