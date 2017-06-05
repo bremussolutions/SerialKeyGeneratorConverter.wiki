@@ -1,1 +1,1 @@
-Here the getting started lines
+1. Download the [current version](https://github.com/bremussolutions/SerialKeyGeneratorConverter/releases/tag/1.0) of the Serial Key Generator Converter 
