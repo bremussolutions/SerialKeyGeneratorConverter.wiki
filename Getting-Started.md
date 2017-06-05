@@ -1,1 +1,2 @@
-1. Download the [current version](https://github.com/bremussolutions/SerialKeyGeneratorConverter/releases/tag/1.0) of the Serial Key Generator Converter 
+1. Download the [current version](https://github.com/bremussolutions/SerialKeyGeneratorConverter/releases) of the Serial Key Generator Converter
+2. Unzip the installation files and install the application
