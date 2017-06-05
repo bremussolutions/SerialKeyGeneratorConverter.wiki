@@ -62,3 +62,5 @@ To convert a registration file which was generated with the Serial Key Generator
         }
 
 ## Convertion (Serial Key Generator Converter)
+
+_Coming soon_
