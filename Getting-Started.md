@@ -63,4 +63,6 @@ To convert a registration file which was generated with the Serial Key Generator
 
 ## Convertion (Serial Key Generator Converter)
 
-_Coming soon_
+1. Start the Serial Key Generator Converter
+2. Open a registration file with File -> Open...
+![New Registration File](https://github.com/bremussolutions/SerialKeyGeneratorConverter/blob/master/Documentation/Images/getting_started_04.JPG)
