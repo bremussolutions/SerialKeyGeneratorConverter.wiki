@@ -4,3 +4,4 @@ Unfortunately the generated code registration files aren't compatible with .NET 
 
 This tool converts a Access Database Registration File (generated from Serial Key Generator 7.0) into a SQLite Database Registration File which is readable by .NET Core.
 
+Check the [Getting Started](https://github.com/bremussolutions/SerialKeyGeneratorConverter/wiki/Getting-Started) page and lern more!
